@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Can I?💘</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: pink;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    #box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      color: #ff3366;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #ff3366;
+      color: white;
+    }
+
+    #no {
+      background: #999;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="box">
+    <h1>Can I be your Valentine? 💖</h1>
+    <button id="yes">YES</button>
+    <button id="no">NO</button>
+  </div>
+
+  <script>
+    var yesBtn = document.getElementById("yes");
+    var noBtn = document.getElementById("no");
+    var box = document.getElementById("box");
+
+    var messages = [
+      "Are you sure?",
+      "Baby u sure?",
+      "Babyyyyyy",
+      "Just say yes baby",
+      "Baby pleaseeee"
+    ];
+
+    var count = 0;
+    var scale = 1;
+
+    noBtn.onclick = function () {
+      if (count < messages.length) {
+        noBtn.innerHTML = messages[count];
+      } else {
+        noBtn.innerHTML = "Pleaseeee 😭";
+      }
+
+      scale += 0.3;
+      yesBtn.style.transform = "scale(" + scale + ")";
+      count++;
+    };
+
+    yesBtn.onclick = function () {
+      box.innerHTML =
+        "<h1>I love youuuu so much, Guada! ❤️<br><br>See you!</h1>";
+    };
+  </script>
+
+</body>
+</html>
